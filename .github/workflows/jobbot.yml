@@ -1,0 +1,41 @@
+name: job alerts
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Only print results, send nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: jobbot
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Check for new jobs
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 -u jobbot.py ${{ inputs.test && '--test' || '' }}
+
+      - name: Save which jobs have been seen
+        if: ${{ always() && !inputs.test }}
+        run: |
+          if [ -f seen.json ]; then
+            git config user.name jobbot
+            git config user.email jobbot@users.noreply.github.com
+            git add seen.json
+            git diff --cached --quiet || (git commit -m "update seen jobs" && git pull --rebase && git push)
+          fi
