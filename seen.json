@@ -22,9 +22,53 @@
 "d": "2026-12-15",
 "fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
 },
+"nhs:C9164-26-00083": {
+"d": "2026-12-15",
+"fp": "clinicalteachingfellowintraumaandorthopaedics|nottinghamuniversityhospitalsnhstrusts"
+},
+"nhs:C9262-26-00125": {
+"d": "2026-12-15",
+"fp": "internalclinicalfellowinqualityimprovementgeneralsurgery|northcumbriaintegratedcarenhsfoundationtrust"
+},
 "nhs:C9287-26-00185": {
 "d": "2026-12-15",
 "fp": "juniorclinicalfellow|liverpooluniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9292-26-00022": {
+"d": "2026-12-15",
+"fp": "acutemedicinest12|theprincessalexandrahospitalnhstrust"
+},
+"nhs:C9293-26-00028": {
+"d": "2026-12-15",
+"fp": "clinicalfellowinultrasoundemergencymedicine|homertonhealthcarenhsfoundationtrust"
+},
+"nhs:C9309-26-00067": {
+"d": "2026-12-15",
+"fp": "juniorclinicalfellowequivalenttoct12level|universitycollegelondonhospitalsnhsfoundationtrust"
+},
+"nhs:C9321-26-00166": {
+"d": "2026-12-15",
+"fp": "clinicalfellowindermatology|oxforduniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9344-26-00087": {
+"d": "2026-12-15",
+"fp": "trustdoctoringeneralmedicinest1|eastkenthospitalsuniversitynhsfoundationtrust"
+},
+"nhs:C9390-26-00323": {
+"d": "2026-12-15",
+"fp": "juniorclinicalfellow|midandsouthessexnhsfoundationtrust"
+},
+"nhs:C9391-26-00170": {
+"d": "2026-12-15",
+"fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
+},
+"nhs:C9427-26-00021": {
+"d": "2026-12-15",
+"fp": "acutecaretrustdoctorct13intensivecaremedicine|royalunitedhospitalsbathnhsfoundationtrust"
+},
+"nhs:C9434-26-00082": {
+"d": "2026-12-15",
+"fp": "ledst12inelderlycaremedicine|buckinghamshirehealthcarenhstrust"
 }
 }
 }
