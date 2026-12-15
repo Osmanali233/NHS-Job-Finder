@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Telegram alerts for new junior doctor jobs on NHS Jobs, HealthJobsUK and HSC Jobs NI.
+"""Telegram alerts for new junior doctor jobs on NHS Jobs, Trac/HealthJobsUK, NHS Scotland and HSC Jobs NI.
 
 Needs only Python 3 (no extra packages).
 
@@ -31,8 +31,8 @@ PLACES = []        # e.g. ["sheffield", "northern ireland"]   empty = all of the
 NHS_PAGES = 3      # NHS Jobs is sorted newest first, so a few pages is enough
 HJ_PAGES = 10      # HealthJobsUK pages to read for each search word
 FULL_EVERY = 30    # minutes between full checks (HealthJobsUK is only read then)
-SITES_OFF = ["hj"]  # sites to skip. HealthJobsUK blocks GitHub (error 403), so it is off here.
-                    # If you run the bot on your own computer, set this to [] to turn it back on.
+SITES_OFF = []     # sites to skip, e.g. ["hj"] if Trac keeps getting blocked
+SLOW_SITES = ["hj", "scot"]   # big sites, only read on full checks
 PAUSE = 2          # seconds between requests, to be gentle on the sites
 STATE_FILE = "seen.json"
 # ---------------------------------------------------------------------------
@@ -49,6 +49,7 @@ ROLE = rx(
     r"(?:clinical|medical|teaching|education|simulation)\b[^,]{0,30}?\bfellow",
     r"junior\b.{0,25}?\b(?:doctor|fellow)", r"resident doctor", r"trust[- ]grade",
     r"trust doctor", r"locally[- ]employed doctor", r"senior house officer",
+    r"locum appointment for (?:service|training)",
     r"sho\b", r"fy?[12]\b", r"foundation (?:year|doctor|level|programme)", r"ct[12]\b",
     r"st[12]\b", r"core (?:trainee|training|level)", r"la[st]\b",
 )
@@ -189,10 +190,13 @@ def nhs_jobs(errors, full):
 
 
 # -------------------------------- HealthJobsUK -----------------------------
-def parse_hj(page):
+TRAC_SITES = ["https://www.nhsjobs.com/", "https://www.healthjobsuk.com/"]
+
+
+def parse_hj(page, base="https://www.healthjobsuk.com/"):
     best = {}
     for href, parts in links_in(page):
-        url = urllib.parse.urljoin("https://www.healthjobsuk.com/", href).split("?")[0]
+        url = urllib.parse.urljoin(base, href).split("?")[0]
         match = re.search(r"/job/[^#]*-v(\d+)$", url)
         if match and len(" ".join(parts)) > len(" ".join(best.get(match[1], ("", []))[1])):
             best[match[1]] = (url, parts)
@@ -210,18 +214,25 @@ def parse_hj(page):
 
 
 def healthjobsuk(errors, full):
-    jobs = {}
+    jobs, sites = {}, list(TRAC_SITES)
     for word in SEARCH_WORDS:
         seen_for_word = set()
         for page in range(1, HJ_PAGES + 1):
             params = {"JobSearch_q": word}
             if page > 1:
                 params.update({"_pg": page, "_pgid": ""})
-            try:
-                found = parse_hj(fetch("https://www.healthjobsuk.com/job_list?"
-                                       + urllib.parse.urlencode(params)))
-            except RuntimeError as err:
-                errors.append(str(err))
+            found = None
+            while sites and found is None:
+                try:
+                    found = parse_hj(fetch(sites[0] + "job_list?"
+                                           + urllib.parse.urlencode(params)), sites[0])
+                except RuntimeError as err:
+                    errors.append(str(err))
+                    if "403" in str(err):
+                        sites.pop(0)     # this site blocks us, try the other one
+                    else:
+                        break
+            if not found:
                 break
             fresh = [j for j in found if j["key"] not in seen_for_word]
             if not fresh:
@@ -261,8 +272,42 @@ def hsc_jobs(errors, full):
         return []
 
 
-SOURCES = {"nhs": ("NHS Jobs", nhs_jobs), "hj": ("HealthJobsUK", healthjobsuk),
-           "hsc": ("HSC Jobs NI", hsc_jobs)}
+# --------------------------------- NHS Scotland ----------------------------
+SCOT_FEED = "https://apply.jobs.scot.nhs.uk/feed/nhsfeed"
+
+
+def parse_scot(xml):
+    jobs = []
+    for item in ET.fromstring(xml).iter("item"):
+        found = {local(el.tag).lower(): (el.text or "").strip() for el in item}
+        title, link = found.get("title", ""), found.get("link") or found.get("url", "")
+        family = found.get("jobfamily", "")
+        if not title or not link or (family and "medic" not in family.lower()):
+            continue
+        match = re.search(r"jobid=(\d+)", link, re.I)
+        ident = match[1] if match else found.get("reference") or link
+        url = (f"https://apply.jobs.scot.nhs.uk/Job/JobDetail?JobId={ident}"
+               if match else link)
+        closes = found.get("closingdate", "")
+        day = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4})", closes)
+        if day:
+            closes = f"{day[3]}-{day[2]}-{day[1]}"
+        place = ", ".join(x for x in (found.get("location", ""), found.get("postcode", "")) if x)
+        jobs.append(make_job("scot", ident, title, url, employer=found.get("nhsboard", ""),
+                             place=place, salary=found.get("salary", "")[:120], closes=closes))
+    return jobs
+
+
+def scot_jobs(errors, full):
+    try:
+        return parse_scot(fetch(SCOT_FEED))
+    except (RuntimeError, ET.ParseError) as err:
+        errors.append(str(err))
+        return []
+
+
+SOURCES = {"nhs": ("NHS Jobs", nhs_jobs), "hj": ("Trac / HealthJobsUK", healthjobsuk),
+           "scot": ("NHS Scotland", scot_jobs), "hsc": ("HSC Jobs NI", hsc_jobs)}
 
 
 # --------------------------------- Telegram --------------------------------
@@ -402,7 +447,7 @@ def run_once(test=False):
 
     results, broken = {}, []
     for source, (name, grab) in SOURCES.items():
-        if source in SITES_OFF or (source == "hj" and not full):
+        if source in SITES_OFF or (source in SLOW_SITES and not full):
             continue
         errors = []
         try:
