@@ -1,0 +1,30 @@
+{
+"fails": {
+"hj": 1,
+"hsc": 0,
+"nhs": 0
+},
+"last_full": "2026-12-15T17:26:51.651726+00:00",
+"ready": [
+"nhs",
+"hsc"
+],
+"seen": {
+"hsc:50518": {
+"d": "2026-12-15",
+"fp": "clinicalfellowrehabilitiationandpalliativecare|hscnorthernireland"
+},
+"hsc:50521": {
+"d": "2026-12-15",
+"fp": "clinicalfellowinvirtualward|hscnorthernireland"
+},
+"hsc:50596": {
+"d": "2026-12-15",
+"fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
+},
+"nhs:C9287-26-00185": {
+"d": "2026-12-15",
+"fp": "juniorclinicalfellow|liverpooluniversityhospitalsnhsfoundationtrust"
+}
+}
+}
