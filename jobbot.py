@@ -30,6 +30,8 @@ PLACES = []        # e.g. ["sheffield", "northern ireland"]   empty = all of the
 NHS_PAGES = 3      # NHS Jobs is sorted newest first, so a few pages is enough
 HJ_PAGES = 10      # HealthJobsUK pages to read for each search word
 FULL_EVERY = 30    # minutes between full checks (HealthJobsUK is only read then)
+SITES_OFF = ["hj"]  # sites to skip. HealthJobsUK blocks GitHub (error 403), so it is off here.
+                    # If you run the bot on your own computer, set this to [] to turn it back on.
 PAUSE = 2          # seconds between requests, to be gentle on the sites
 STATE_FILE = "seen.json"
 # ---------------------------------------------------------------------------
@@ -398,7 +400,7 @@ def run_once(test=False):
 
     results, broken = {}, []
     for source, (name, grab) in SOURCES.items():
-        if source == "hj" and not full:
+        if source in SITES_OFF or (source == "hj" and not full):
             continue
         errors = []
         try:
