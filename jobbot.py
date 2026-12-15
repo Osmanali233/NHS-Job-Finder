@@ -31,7 +31,8 @@ PLACES = []        # e.g. ["sheffield", "northern ireland"]   empty = all of the
 NHS_PAGES = 3      # NHS Jobs is sorted newest first, so a few pages is enough
 HJ_PAGES = 10      # HealthJobsUK pages to read for each search word
 FULL_EVERY = 30    # minutes between full checks (HealthJobsUK is only read then)
-SITES_OFF = []     # sites to skip, e.g. ["hj"] if Trac keeps getting blocked
+SITES_OFF = ["hj"]  # sites to skip. Trac (nhsjobs.com and HealthJobsUK) blocks GitHub.
+                    # On your own computer you could try [] to turn it back on.
 SLOW_SITES = ["hj", "scot"]   # big sites, only read on full checks
 PAUSE = 2          # seconds between requests, to be gentle on the sites
 STATE_FILE = "seen.json"
@@ -49,7 +50,7 @@ ROLE = rx(
     r"(?:clinical|medical|teaching|education|simulation)\b[^,]{0,30}?\bfellow",
     r"junior\b.{0,25}?\b(?:doctor|fellow)", r"resident doctor", r"trust[- ]grade",
     r"trust doctor", r"locally[- ]employed doctor", r"senior house officer",
-    r"locum appointment for (?:service|training)",
+    r"locum appointment (?:for|of) (?:service|training)",
     r"sho\b", r"fy?[12]\b", r"foundation (?:year|doctor|level|programme)", r"ct[12]\b",
     r"st[12]\b", r"core (?:trainee|training|level)", r"la[st]\b",
 )
@@ -58,6 +59,7 @@ NOT_DOCTOR = rx(
     r"psychologist", r"paramedic", r"radiograph", r"therapist",
     r"physician(?:'s)? (?:associate|assistant)", r"scientist", r"technician",
     r"administrator", r"secretary", r"co-?ordinator", r"practitioner",
+    r"by invite only", r"staff bank",
 )
 SENIOR = rx(
     r"consultant", r"senior", r"str?[3-8]\b", r"registrar", r"spr\b", r"higher",
