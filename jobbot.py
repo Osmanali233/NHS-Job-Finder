@@ -22,8 +22,9 @@ from html.parser import HTMLParser
 
 # ------------------------- settings you can change -------------------------
 SEARCH_WORDS = [
-    "clinical fellow", "junior doctor", "resident doctor", "trust grade",
-    "trust doctor", "senior house officer", "teaching fellow",
+    "clinical fellow", "junior clinical fellow", "junior doctor", "resident doctor",
+    "foundation doctor", "FY1", "FY2", "CT1", "ST1", "SHO", "trust grade",
+    "locally employed doctor", "teaching fellow",
 ]
 SPECIALTIES = []   # e.g. ["psychiatry", "emergency"]     empty = every specialty
 PLACES = []        # e.g. ["sheffield", "northern ireland"]   empty = all of the UK
@@ -48,7 +49,7 @@ ROLE = rx(
     r"(?:clinical|medical|teaching|education|simulation)\b[^,]{0,30}?\bfellow",
     r"junior\b.{0,25}?\b(?:doctor|fellow)", r"resident doctor", r"trust[- ]grade",
     r"trust doctor", r"locally[- ]employed doctor", r"senior house officer",
-    r"sho\b", r"fy?[12]\b", r"foundation (?:year|doctor|level)", r"ct[123]\b",
+    r"sho\b", r"fy?[12]\b", r"foundation (?:year|doctor|level|programme)", r"ct[12]\b",
     r"st[12]\b", r"core (?:trainee|training|level)", r"la[st]\b",
 )
 NOT_DOCTOR = rx(
@@ -62,7 +63,8 @@ SENIOR = rx(
     r"post[- ]?cct", r"specialty doctor", r"associate specialist",
 )
 JUNIOR = rx(
-    r"junior", r"sho\b", r"fy?[12]\b", r"foundation", r"ct[123]\b", r"str?[12]\b",
+    r"junior", r"sho\b", r"fy?[12]\b", r"foundation (?:year|doctor|level|programme)",
+    r"ct[12]\b", r"str?[12]\b",
     r"core\b",
 )
 
@@ -417,6 +419,11 @@ def run_once(test=False):
         if test:
             for job in wanted[:10]:
                 print("\n" + describe(job))
+            skipped = [x["title"] for x in results[source] if not is_wanted(x)]
+            if skipped:
+                print("\n  Skipped, not matching your levels (first 25):")
+                for title in skipped[:25]:
+                    print("   -", title)
             print()
 
     if test:
