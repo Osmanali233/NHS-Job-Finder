@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-16T12:51:21.111378+00:00",
+"last_full": "2026-12-16T13:41:48.853267+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -135,6 +135,10 @@
 "scot:277443": {
 "d": "2026-12-16",
 "fp": "clinicalfellowobstetricsgynaecology|nhsgreaterglasgowclyde"
+},
+"scot:277876": {
+"d": "2026-12-16",
+"fp": "clinicalteachingfellowacutecarespecialities|nhswesternisles"
 },
 "scot:277904": {
 "d": "2026-12-16",
