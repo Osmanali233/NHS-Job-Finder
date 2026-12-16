@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-16T14:30:35.488042+00:00",
+"last_full": "2026-12-16T15:17:42.229460+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -23,6 +23,10 @@
 "hsc:50596": {
 "d": "2026-12-16",
 "fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
+},
+"nhs:C9155-GSMD-1226-32": {
+"d": "2026-12-16",
+"fp": "residentdoctor|southtynesideandsunderlandnhsfoundationtrust"
 },
 "nhs:C9164-26-00061": {
 "d": "2026-12-16",
@@ -99,6 +103,14 @@
 "nhs:C9391-26-00170": {
 "d": "2026-12-16",
 "fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
+},
+"nhs:C9426-26-00045": {
+"d": "2026-12-16",
+"fp": "bankclinicalfellowfy2st1st2medicine|thequeenelizabethhospitalkingslynnnhsft"
+},
+"nhs:C9426-26-00046": {
+"d": "2026-12-16",
+"fp": "bankclinicalfellowfy2st1st2medicine|thequeenelizabethhospitalkingslynnnhsft"
 },
 "nhs:C9427-26-00021": {
 "d": "2026-12-16",
