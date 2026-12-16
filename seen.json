@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-16T11:17:19.958151+00:00",
+"last_full": "2026-12-16T12:00:24.706102+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -39,6 +39,10 @@
 "nhs:C9190-26-00106": {
 "d": "2026-12-16",
 "fp": "lasfy2leveldoctor|sheffieldteachinghospitalsnhsfoundationtrust"
+},
+"nhs:C9213-26-00091": {
+"d": "2026-12-16",
+"fp": "juniorclinicalfellow|kingscollegehospitalnhsfoundationtrust"
 },
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
@@ -103,6 +107,10 @@
 "nhs:C9434-26-00082": {
 "d": "2026-12-16",
 "fp": "ledst12inelderlycaremedicine|buckinghamshirehealthcarenhstrust"
+},
+"nhs:C9436-26-00057": {
+"d": "2026-12-16",
+"fp": "clinicalfellowinearlyinterventioninpsychosisservice|birminghamandsolihullmentalhealthnhsfoundationtrust"
 },
 "scot:275631": {
 "d": "2026-12-16",
