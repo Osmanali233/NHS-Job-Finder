@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-16T15:58:05.930767+00:00",
+"last_full": "2026-12-16T16:33:24.580779+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -71,6 +71,10 @@
 "nhs:C9293-26-00028": {
 "d": "2026-12-15",
 "fp": "clinicalfellowinultrasoundemergencymedicine|homertonhealthcarenhsfoundationtrust"
+},
+"nhs:C9301-26-00167": {
+"d": "2026-12-16",
+"fp": "trustdoctorinacutepsychiatry|midlandspartnershipnhsfoundationtrust"
 },
 "nhs:C9309-26-00067": {
 "d": "2026-12-16",
