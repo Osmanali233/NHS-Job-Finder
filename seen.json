@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-16T09:33:06.992109+00:00",
+"last_full": "2026-12-16T10:25:52.561878+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -31,6 +31,10 @@
 "nhs:C9164-26-00083": {
 "d": "2026-12-16",
 "fp": "clinicalteachingfellowintraumaandorthopaedics|nottinghamuniversityhospitalsnhstrusts"
+},
+"nhs:C9188-26-00066": {
+"d": "2026-12-16",
+"fp": "juniorfellowinsurgery|universityhospitalsouthamptonnhstrust"
 },
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
