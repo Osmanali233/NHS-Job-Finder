@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-17T10:12:02.217065+00:00",
+"last_full": "2026-12-17T10:53:57.959535+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -132,6 +132,10 @@
 "d": "2026-12-16",
 "fp": "clinicalfellowinearlyinterventioninpsychosisservice|birminghamandsolihullmentalhealthnhsfoundationtrust"
 },
+"nhs:H9040-26-00099": {
+"d": "2026-12-17",
+"fp": "juniorclinicalfellowingeneralmedicinecareoftheelderly|aneurinbevanuniversityhealthboard"
+},
 "scot:275631": {
 "d": "2026-12-17",
 "fp": "clinicalfellowlowerlimbarthroplasty|nhsgoldenjubilee"
@@ -163,6 +167,10 @@
 "scot:277904": {
 "d": "2026-12-17",
 "fp": "locumappointmentoftraininglatacuteandgeneralinternalmedicinetraining|nhsayrshirearran"
+},
+"scot:278300": {
+"d": "2026-12-17",
+"fp": "267886latophthalmology|nhslothian"
 }
 }
 }
