@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-17T12:04:48.957393+00:00",
+"last_full": "2026-12-17T12:54:19.786447+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -67,6 +67,10 @@
 "nhs:C9287-26-00185": {
 "d": "2026-12-17",
 "fp": "juniorclinicalfellow|liverpooluniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9290-26-00037": {
+"d": "2026-12-17",
+"fp": "juniorclinicalfellowinobstetricsandgynaecology|imperialcollegehealthcarenhstrust"
 },
 "nhs:C9292-26-00022": {
 "d": "2026-12-17",
@@ -144,6 +148,10 @@
 "d": "2026-12-17",
 "fp": "juniorclinicalfellowingeneralmedicinecareoftheelderly|aneurinbevanuniversityhealthboard"
 },
+"nhs:H9050-26-00287": {
+"d": "2026-12-17",
+"fp": "juniorclinicalfellowinanaesthesiaandcriticalcare|betsicadwaladruniversityhealthboard"
+},
 "scot:275631": {
 "d": "2026-12-17",
 "fp": "clinicalfellowlowerlimbarthroplasty|nhsgoldenjubilee"
@@ -179,6 +187,10 @@
 "scot:278300": {
 "d": "2026-12-17",
 "fp": "267886latophthalmology|nhslothian"
+},
+"scot:278343": {
+"d": "2026-12-17",
+"fp": "267929clinicalfellowingeneralsurgery|nhslothian"
 }
 }
 }
