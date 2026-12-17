@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-17T16:39:09.848511+00:00",
+"last_full": "2026-12-17T17:16:47.854567+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -47,6 +47,10 @@
 "nhs:C9196-26-00097": {
 "d": "2026-12-17",
 "fp": "clinicalfellowfy3inhaematology|guysandstthomasnhsfoundationtrust"
+},
+"nhs:C9200-26-00109": {
+"d": "2026-12-17",
+"fp": "juniorclinicalfellowinpaediatricneuroscience|stgeorgesuniversityhospitalsnhsfoundationtrust"
 },
 "nhs:C9213-26-00091": {
 "d": "2026-12-16",
