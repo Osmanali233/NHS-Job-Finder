@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-17T12:54:19.786447+00:00",
+"last_full": "2026-12-17T13:47:43.807075+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -51,6 +51,10 @@
 "nhs:C9213-26-00091": {
 "d": "2026-12-16",
 "fp": "juniorclinicalfellow|kingscollegehospitalnhsfoundationtrust"
+},
+"nhs:C9234-26-00078": {
+"d": "2026-12-17",
+"fp": "clinicalfellowinanaesthetics|norfolkandnorwichuniversityhospital"
 },
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
