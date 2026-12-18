@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T10:04:26.457492+00:00",
+"last_full": "2026-12-18T10:46:14.473195+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -91,6 +91,10 @@
 "nhs:C9293-26-00028": {
 "d": "2026-12-15",
 "fp": "clinicalfellowinultrasoundemergencymedicine|homertonhealthcarenhsfoundationtrust"
+},
+"nhs:C9298-26-00174": {
+"d": "2026-12-18",
+"fp": "clinicalfellowcongenitalcardiacsurgery|leedsteachinghospitals"
 },
 "nhs:C9301-26-00167": {
 "d": "2026-12-17",
