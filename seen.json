@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T18:06:36.074771+00:00",
+"last_full": "2026-12-18T18:51:42.568194+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -155,6 +155,10 @@
 "nhs:C9344-26-00087": {
 "d": "2026-12-16",
 "fp": "trustdoctoringeneralmedicinest1|eastkenthospitalsuniversitynhsfoundationtrust"
+},
+"nhs:C9349-26-00436": {
+"d": "2026-12-18",
+"fp": "juniorlocallyemployeddoctorinurology|manchesteruniversitynhsfoundationtrust"
 },
 "nhs:C9356-26-00083": {
 "d": "2026-12-18",
