@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T11:59:56.474696+00:00",
+"last_full": "2026-12-18T12:49:05.374732+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -23,6 +23,10 @@
 "hsc:50596": {
 "d": "2026-12-18",
 "fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
+},
+"nhs:B9848-26-00023": {
+"d": "2026-12-18",
+"fp": "clinicalfellowcommunitymedicine|bromleyhealthcarecic"
 },
 "nhs:C9155-GSMD-1226-32": {
 "d": "2026-12-18",
@@ -84,9 +88,17 @@
 "d": "2026-12-17",
 "fp": "clinicalfellowinurology|salisburynhsfoundationtrust"
 },
+"nhs:C9279-26-00055": {
+"d": "2026-12-18",
+"fp": "locallyemployeddoctorinanaestheticsicuct3equivalent|universityhospitalssussexnhsfoundationtrust279"
+},
 "nhs:C9287-26-00185": {
 "d": "2026-12-18",
 "fp": "juniorclinicalfellow|liverpooluniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9289-26-00040": {
+"d": "2026-12-18",
+"fp": "juniorclinicalfellowinpaediatricsandneonatology|chelseaandwestminsterhospitalnhsfoundationtrust"
 },
 "nhs:C9290-26-00037": {
 "d": "2026-12-18",
@@ -103,6 +115,10 @@
 "nhs:C9298-26-00174": {
 "d": "2026-12-18",
 "fp": "clinicalfellowcongenitalcardiacsurgery|leedsteachinghospitals"
+},
+"nhs:C9298-26-00177": {
+"d": "2026-12-18",
+"fp": "trustdoctorneurology|leedsteachinghospitals"
 },
 "nhs:C9301-26-00167": {
 "d": "2026-12-17",
@@ -152,6 +168,10 @@
 "d": "2026-12-17",
 "fp": "clinicalfellowinpaediatrics|bristolnhsfoundationtrust"
 },
+"nhs:C9387-26-00369": {
+"d": "2026-12-18",
+"fp": "clinicalfellowinneonataltransportsonar|bristolnhsfoundationtrust"
+},
 "nhs:C9390-26-00323": {
 "d": "2026-12-17",
 "fp": "juniorclinicalfellow|midandsouthessexnhsfoundationtrust"
@@ -187,6 +207,10 @@
 "nhs:C9436-26-00057": {
 "d": "2026-12-16",
 "fp": "clinicalfellowinearlyinterventioninpsychosisservice|birminghamandsolihullmentalhealthnhsfoundationtrust"
+},
+"nhs:H9001-26-00065": {
+"d": "2026-12-18",
+"fp": "clinicalresearchfellowinexperimentalfunctionalneurosurgery|cardiffandvaleuniversityhealthboard"
 },
 "nhs:H9040-26-00099": {
 "d": "2026-12-17",
