@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T15:51:35.800320+00:00",
+"last_full": "2026-12-18T16:23:32.375825+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -83,6 +83,10 @@
 "nhs:C9259-26-00136": {
 "d": "2026-12-18",
 "fp": "trustdoctoreqvtost12insolidtumouroncology|bartshealthnhstrust"
+},
+"nhs:C9259-26-00142": {
+"d": "2026-12-18",
+"fp": "trustdoctoreqvtost12inneonatalmedicine|bartshealthnhstrust"
 },
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
