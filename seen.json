@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T10:46:14.473195+00:00",
+"last_full": "2026-12-18T11:21:55.786807+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -64,6 +64,14 @@
 "d": "2026-12-17",
 "fp": "clinicalfellowinanaesthetics|norfolkandnorwichuniversityhospital"
 },
+"nhs:C9236-26-00142": {
+"d": "2026-12-18",
+"fp": "neurosurgeryclinicalfellowneurooncology|northerncarealliancenhsfoundationtrust"
+},
+"nhs:C9259-26-00134": {
+"d": "2026-12-18",
+"fp": "trustdoctoreqvtost12inpalliativemedicine|bartshealthnhstrust"
+},
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
 "fp": "internalclinicalfellowinqualityimprovementgeneralsurgery|northcumbriaintegratedcarenhsfoundationtrust"
@@ -103,6 +111,10 @@
 "nhs:C9309-26-00067": {
 "d": "2026-12-18",
 "fp": "juniorclinicalfellowequivalenttoct12level|universitycollegelondonhospitalsnhsfoundationtrust"
+},
+"nhs:C9309-26-00108": {
+"d": "2026-12-18",
+"fp": "neurologyadvancedclinicalfellowshipmovementdisorders|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9321-26-00166": {
 "d": "2026-12-18",
@@ -175,6 +187,10 @@
 "nhs:H9040-26-00099": {
 "d": "2026-12-17",
 "fp": "juniorclinicalfellowingeneralmedicinecareoftheelderly|aneurinbevanuniversityhealthboard"
+},
+"nhs:H9040-26-00106": {
+"d": "2026-12-18",
+"fp": "juniorclinicalfellowinorthogeriatricmedicine|aneurinbevanuniversityhealthboard"
 },
 "nhs:H9050-26-00287": {
 "d": "2026-12-17",
