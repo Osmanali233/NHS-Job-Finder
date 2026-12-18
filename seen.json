@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-18T12:49:05.374732+00:00",
+"last_full": "2026-12-18T13:39:20.518899+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -72,9 +72,17 @@
 "d": "2026-12-18",
 "fp": "neurosurgeryclinicalfellowneurooncology|northerncarealliancenhsfoundationtrust"
 },
+"nhs:C9236-26-00144": {
+"d": "2026-12-18",
+"fp": "juniorclinicalfellowacutemedicine|northerncarealliancenhsfoundationtrust"
+},
 "nhs:C9259-26-00134": {
 "d": "2026-12-18",
 "fp": "trustdoctoreqvtost12inpalliativemedicine|bartshealthnhstrust"
+},
+"nhs:C9259-26-00136": {
+"d": "2026-12-18",
+"fp": "trustdoctoreqvtost12insolidtumouroncology|bartshealthnhstrust"
 },
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
@@ -151,6 +159,10 @@
 "nhs:C9361-26-00055": {
 "d": "2026-12-16",
 "fp": "juniorclinicalfellowinobstetricsgynaecology|eastandnorthhertfordshireteachingnhstrust"
+},
+"nhs:C9363-26-00164": {
+"d": "2026-12-18",
+"fp": "juniorclinicalfellowinforensicpsychiatry|eastlondonnhsfoundationtrust"
 },
 "nhs:C9364-26-00028": {
 "d": "2026-12-18",
