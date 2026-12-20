@@ -21,7 +21,7 @@
 "fp": "clinicalfellowinvirtualward|hscnorthernireland"
 },
 "hsc:50596": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
 },
 "nhs:B9848-26-00023": {
@@ -41,7 +41,7 @@
 "fp": "clinicalteachingfellowintraumaandorthopaedics|nottinghamuniversityhospitalsnhstrusts"
 },
 "nhs:C9188-26-00066": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorfellowinsurgery|universityhospitalsouthamptonnhstrust"
 },
 "nhs:C9190-26-00106": {
@@ -57,7 +57,7 @@
 "fp": "clinicalfellowfy3inhaematology|guysandstthomasnhsfoundationtrust"
 },
 "nhs:C9200-26-00109": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorclinicalfellowinpaediatricneuroscience|stgeorgesuniversityhospitalsnhsfoundationtrust"
 },
 "nhs:C9213-26-00091": {
@@ -69,7 +69,7 @@
 "fp": "clinicalfellowinanaesthetics|norfolkandnorwichuniversityhospital"
 },
 "nhs:C9236-26-00142": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "neurosurgeryclinicalfellowneurooncology|northerncarealliancenhsfoundationtrust"
 },
 "nhs:C9236-26-00144": {
@@ -77,15 +77,15 @@
 "fp": "juniorclinicalfellowacutemedicine|northerncarealliancenhsfoundationtrust"
 },
 "nhs:C9259-26-00134": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "trustdoctoreqvtost12inpalliativemedicine|bartshealthnhstrust"
 },
 "nhs:C9259-26-00136": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "trustdoctoreqvtost12insolidtumouroncology|bartshealthnhstrust"
 },
 "nhs:C9259-26-00142": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "trustdoctoreqvtost12inneonatalmedicine|bartshealthnhstrust"
 },
 "nhs:C9262-26-00125": {
@@ -101,11 +101,11 @@
 "fp": "clinicalfellowinurology|salisburynhsfoundationtrust"
 },
 "nhs:C9279-26-00055": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "locallyemployeddoctorinanaestheticsicuct3equivalent|universityhospitalssussexnhsfoundationtrust279"
 },
 "nhs:C9287-26-00185": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorclinicalfellow|liverpooluniversityhospitalsnhsfoundationtrust"
 },
 "nhs:C9289-26-00040": {
@@ -137,7 +137,7 @@
 "fp": "trustdoctorinacutepsychiatry|midlandspartnershipnhsfoundationtrust"
 },
 "nhs:C9309-26-00067": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorclinicalfellowequivalenttoct12level|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00108": {
@@ -145,7 +145,7 @@
 "fp": "neurologyadvancedclinicalfellowshipmovementdisorders|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9321-26-00166": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowindermatology|oxforduniversityhospitalsnhsfoundationtrust"
 },
 "nhs:C9331-26-00053": {
@@ -157,11 +157,11 @@
 "fp": "trustdoctoringeneralmedicinest1|eastkenthospitalsuniversitynhsfoundationtrust"
 },
 "nhs:C9349-26-00436": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorlocallyemployeddoctorinurology|manchesteruniversitynhsfoundationtrust"
 },
 "nhs:C9356-26-00083": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "trustdoctorct12paediatricsurgerygeneral|hulluniversityteachinghospitalsnhstrust"
 },
 "nhs:C9361-26-00055": {
@@ -173,7 +173,7 @@
 "fp": "juniorclinicalfellowinforensicpsychiatry|eastlondonnhsfoundationtrust"
 },
 "nhs:C9364-26-00028": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "lastrustgradestlevelpsychiatry|essexpartnershipuniversitynhsfoundationtrust"
 },
 "nhs:C9381-26-0469": {
@@ -197,7 +197,7 @@
 "fp": "juniorclinicalfellow|midandsouthessexnhsfoundationtrust"
 },
 "nhs:C9390-26-00351": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowst2paediatrics|midandsouthessexnhsfoundationtrust"
 },
 "nhs:C9391-26-00169": {
@@ -209,11 +209,11 @@
 "fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
 },
 "nhs:C9426-26-00045": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "bankclinicalfellowfy2st1st2medicine|thequeenelizabethhospitalkingslynnnhsft"
 },
 "nhs:C9426-26-00046": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "bankclinicalfellowfy2st1st2medicine|thequeenelizabethhospitalkingslynnnhsft"
 },
 "nhs:C9427-26-00021": {
@@ -229,7 +229,7 @@
 "fp": "clinicalfellowinearlyinterventioninpsychosisservice|birminghamandsolihullmentalhealthnhsfoundationtrust"
 },
 "nhs:H9001-26-00065": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalresearchfellowinexperimentalfunctionalneurosurgery|cardiffandvaleuniversityhealthboard"
 },
 "nhs:H9040-26-00099": {
