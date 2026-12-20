@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-19T23:39:24.549333+00:00",
+"last_full": "2026-12-20T00:50:07.671341+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -29,7 +29,7 @@
 "fp": "clinicalfellowcommunitymedicine|bromleyhealthcarecic"
 },
 "nhs:C9155-GSMD-1226-32": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "residentdoctor|southtynesideandsunderlandnhsfoundationtrust"
 },
 "nhs:C9164-26-00061": {
@@ -201,11 +201,11 @@
 "fp": "clinicalfellowst2paediatrics|midandsouthessexnhsfoundationtrust"
 },
 "nhs:C9391-26-00169": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "juniorclinicalfellowinhepatologyandlivertransplantation|royalfreelondonnhsfoundationtrust"
 },
 "nhs:C9391-26-00170": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
 },
 "nhs:C9426-26-00045": {
@@ -253,7 +253,7 @@
 "fp": "welshclinicalleadershipfellow|healtheducationandimprovementwales"
 },
 "scot:275631": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowlowerlimbarthroplasty|nhsgoldenjubilee"
 },
 "scot:276913": {
@@ -273,27 +273,27 @@
 "fp": "clinicalfellowtier1womenchildren|nhsgreaterglasgowclyde"
 },
 "scot:277416": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalteachingfellowfrailty|nhsayrshirearran"
 },
 "scot:277443": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowobstetricsgynaecology|nhsgreaterglasgowclyde"
 },
 "scot:277500": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalfellowfy2levelorthopaedics|nhsgreaterglasgowclyde"
 },
 "scot:277876": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "clinicalteachingfellowacutecarespecialities|nhswesternisles"
 },
 "scot:277904": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "locumappointmentoftraininglatacuteandgeneralinternalmedicinetraining|nhsayrshirearran"
 },
 "scot:278300": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "267886latophthalmology|nhslothian"
 },
 "scot:278343": {
@@ -301,7 +301,7 @@
 "fp": "267929clinicalfellowingeneralsurgery|nhslothian"
 },
 "scot:278428": {
-"d": "2026-12-19",
+"d": "2026-12-20",
 "fp": "latgeneralsurgery|nhslothian"
 }
 }
