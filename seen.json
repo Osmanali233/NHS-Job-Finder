@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-21T10:27:37.643584+00:00",
+"last_full": "2026-12-21T11:18:58.733210+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -111,6 +111,10 @@
 "nhs:C9289-26-00040": {
 "d": "2026-12-18",
 "fp": "juniorclinicalfellowinpaediatricsandneonatology|chelseaandwestminsterhospitalnhsfoundationtrust"
+},
+"nhs:C9289-PC-346": {
+"d": "2026-12-21",
+"fp": "juniorclinicalfellowtraumaorthopaedics|chelseaandwestminsterhospitalnhsfoundationtrust"
 },
 "nhs:C9290-26-00037": {
 "d": "2026-12-18",
