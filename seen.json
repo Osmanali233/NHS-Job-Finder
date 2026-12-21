@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-21T12:57:21.391954+00:00",
+"last_full": "2026-12-21T13:55:22.126038+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -275,6 +275,10 @@
 "nhs:M9082-26-00005": {
 "d": "2026-12-17",
 "fp": "welshclinicalleadershipfellow|healtheducationandimprovementwales"
+},
+"nhs:M9990-26-00127": {
+"d": "2026-12-21",
+"fp": "tpdforaccsct1amemct2anaestheticswm|nhsengland"
 },
 "scot:275631": {
 "d": "2026-12-21",
