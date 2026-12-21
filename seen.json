@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-21T14:43:37.061426+00:00",
+"last_full": "2026-12-21T15:29:42.737088+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -223,6 +223,10 @@
 "nhs:C9390-26-00351": {
 "d": "2026-12-20",
 "fp": "clinicalfellowst2paediatrics|midandsouthessexnhsfoundationtrust"
+},
+"nhs:C9390-26-00391": {
+"d": "2026-12-21",
+"fp": "posttrustfy2fellowradiology|midandsouthessexnhsfoundationtrust"
 },
 "nhs:C9391-26-00169": {
 "d": "2026-12-21",
