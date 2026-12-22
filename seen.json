@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-22T16:03:29.213704+00:00",
+"last_full": "2026-12-22T16:51:45.797715+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -116,6 +116,10 @@
 "d": "2026-12-22",
 "fp": "trustdoctoreqvtost1inemergencymedicine|bartshealthnhstrust"
 },
+"nhs:C9259-26-00152": {
+"d": "2026-12-22",
+"fp": "trustdoctoringeneralinternalmedicineandgeriatricmedicine|bartshealthnhstrust"
+},
 "nhs:C9262-26-00125": {
 "d": "2026-12-16",
 "fp": "internalclinicalfellowinqualityimprovementgeneralsurgery|northcumbriaintegratedcarenhsfoundationtrust"
@@ -175,6 +179,10 @@
 "nhs:C9298-26-00177": {
 "d": "2026-12-18",
 "fp": "trustdoctorneurology|leedsteachinghospitals"
+},
+"nhs:C9298-26-00191": {
+"d": "2026-12-22",
+"fp": "clinicalfellowgihpbradiology|leedsteachinghospitals"
 },
 "nhs:C9301-26-00167": {
 "d": "2026-12-17",
@@ -383,6 +391,14 @@
 "scot:277904": {
 "d": "2026-12-22",
 "fp": "locumappointmentoftraininglatacuteandgeneralinternalmedicinetraining|nhsayrshirearran"
+},
+"scot:277995": {
+"d": "2026-12-22",
+"fp": "clinicaldevelopmentfellowemergencydepartment|nhsgreaterglasgowclyde"
+},
+"scot:278055": {
+"d": "2026-12-22",
+"fp": "clinicalresearchfellowinrenalmedicine|nhsgreaterglasgowclyde"
 },
 "scot:278115": {
 "d": "2026-12-22",
