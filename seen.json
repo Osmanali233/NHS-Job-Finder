@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-22T10:17:23.499884+00:00",
+"last_full": "2026-12-22T11:43:43.217290+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -72,6 +72,10 @@
 "d": "2026-12-21",
 "fp": "clinicalfellowepu|kingscollegehospitalnhsfoundationtrust"
 },
+"nhs:C9214-26-00115": {
+"d": "2026-12-22",
+"fp": "clinicalfellowfoundationyear3doctorinacutemedicine|sherwoodforesthospitalsnhsfoundationtrust"
+},
 "nhs:C9234-26-00078": {
 "d": "2026-12-17",
 "fp": "clinicalfellowinanaesthetics|norfolkandnorwichuniversityhospital"
@@ -107,6 +111,10 @@
 "nhs:C9267-26-00181": {
 "d": "2026-12-21",
 "fp": "locallyemployeddoctoradultinpatientsaylesbury|oxfordhealthnhstrust"
+},
+"nhs:C9267-26-00183": {
+"d": "2026-12-22",
+"fp": "locallyemployeddoctorashurstpicu|oxfordhealthnhstrust"
 },
 "nhs:C9269-26-00021": {
 "d": "2026-12-17",
@@ -167,6 +175,10 @@
 "nhs:C9321-26-00166": {
 "d": "2026-12-22",
 "fp": "clinicalfellowindermatology|oxforduniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9328-26-00152": {
+"d": "2026-12-22",
+"fp": "clinicalresearchfellowinurology|southteeshospitalsnhsfoundationtrust"
 },
 "nhs:C9331-26-00053": {
 "d": "2026-12-17",
