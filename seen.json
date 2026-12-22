@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-22T13:32:10.593876+00:00",
+"last_full": "2026-12-22T14:25:36.052058+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -63,6 +63,10 @@
 "nhs:C9196-26-00097": {
 "d": "2026-12-18",
 "fp": "clinicalfellowfy3inhaematology|guysandstthomasnhsfoundationtrust"
+},
+"nhs:C9196-26-00122": {
+"d": "2026-12-22",
+"fp": "youngadulthipclinicalfellowfortraumaandorthopaedics|guysandstthomasnhsfoundationtrust"
 },
 "nhs:C9200-26-00109": {
 "d": "2026-12-22",
