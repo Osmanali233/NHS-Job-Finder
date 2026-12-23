@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-23T15:14:49.222955+00:00",
+"last_full": "2026-12-23T16:02:00.109766+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -48,6 +48,10 @@
 "d": "2026-12-23",
 "fp": "trustdoctoranaestheticsnorth|royaldevonuniversityhealthcarenhsfoundationtrust"
 },
+"nhs:C0023-26-00175": {
+"d": "2026-12-23",
+"fp": "trustdoctorsurgicalspecialtyct1coretraininglevel|royaldevonuniversityhealthcarenhsfoundationtrust"
+},
 "nhs:C9155-GSMD-1226-32": {
 "d": "2026-12-23",
 "fp": "residentdoctor|southtynesideandsunderlandnhsfoundationtrust"
@@ -88,6 +92,10 @@
 "d": "2026-12-23",
 "fp": "juniorclinicalfellowinpaediatricneuroscience|stgeorgesuniversityhospitalsnhsfoundationtrust"
 },
+"nhs:C9200-26-00126": {
+"d": "2026-12-23",
+"fp": "juniorclinicalfellowingeneralsurgery|stgeorgesuniversityhospitalsnhsfoundationtrust"
+},
 "nhs:C9213-26-00091": {
 "d": "2026-12-16",
 "fp": "juniorclinicalfellow|kingscollegehospitalnhsfoundationtrust"
@@ -103,6 +111,10 @@
 "nhs:C9214-26-00115": {
 "d": "2026-12-22",
 "fp": "clinicalfellowfoundationyear3doctorinacutemedicine|sherwoodforesthospitalsnhsfoundationtrust"
+},
+"nhs:C9216-26-00145": {
+"d": "2026-12-23",
+"fp": "trustdoctorstrlowerinintensivecaremedicinenontraining|universityhospitalsplymouthnhstrust"
 },
 "nhs:C9234-26-00078": {
 "d": "2026-12-17",
@@ -485,6 +497,10 @@
 "fp": "clinicaldevelopmentfellowinrehabpsychiatry268267pm|nhslothian"
 },
 "scot:278774": {
+"d": "2026-12-23",
+"fp": "advancedclinicalfellowgastroenterologysjm|nhslothian"
+},
+"scot:278787": {
 "d": "2026-12-23",
 "fp": "advancedclinicalfellowgastroenterologysjm|nhslothian"
 }
