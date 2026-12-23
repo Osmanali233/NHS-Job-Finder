@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-23T11:36:13.028399+00:00",
+"last_full": "2026-12-23T12:19:53.908118+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -232,6 +232,10 @@
 "d": "2026-12-23",
 "fp": "clinicalresearchfellowinurology|southteeshospitalsnhsfoundationtrust"
 },
+"nhs:C9328-26-00162": {
+"d": "2026-12-23",
+"fp": "clinicalfellowinoculoplasticsandorbit|southteeshospitalsnhsfoundationtrust"
+},
 "nhs:C9331-26-00053": {
 "d": "2026-12-17",
 "fp": "ledjuniorclinicalfellowmedicinefy2mt02|universityhospitalsofmorecambebaynhstrust"
@@ -372,6 +376,10 @@
 "d": "2026-12-17",
 "fp": "clinicalfellowinanaesthesiaandcriticalcare|betsicadwaladruniversityhealthboard"
 },
+"nhs:H9110-26-00117": {
+"d": "2026-12-23",
+"fp": "juniorclinicalfellowinpaediatrics|cwmtafmorgannwguniversityhealthboard"
+},
 "nhs:M9082-26-00005": {
 "d": "2026-12-17",
 "fp": "welshclinicalleadershipfellow|healtheducationandimprovementwales"
@@ -443,6 +451,10 @@
 "scot:278428": {
 "d": "2026-12-23",
 "fp": "latgeneralsurgery|nhslothian"
+},
+"scot:278556": {
+"d": "2026-12-23",
+"fp": "clinicaldevelopmentfellow|nhshighland"
 },
 "scot:278681": {
 "d": "2026-12-23",
