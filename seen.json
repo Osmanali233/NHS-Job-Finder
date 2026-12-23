@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-23T10:56:27.043105+00:00",
+"last_full": "2026-12-23T11:36:13.028399+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -23,6 +23,10 @@
 "hsc:50596": {
 "d": "2026-12-23",
 "fp": "clinicalfellowinpaediatricemergencymedicineunscheduledcare5xpostsavailable|hscnorthernireland"
+},
+"nhs:B0299-26-00000": {
+"d": "2026-12-23",
+"fp": "clinicalfellow|shootingstarchildrenshospices"
 },
 "nhs:B9848-26-00023": {
 "d": "2026-12-18",
@@ -152,6 +156,10 @@
 "d": "2026-12-17",
 "fp": "clinicalfellowinurology|salisburynhsfoundationtrust"
 },
+"nhs:C9272-26-00044": {
+"d": "2026-12-23",
+"fp": "locallyemployedresidentdoctorintost12level|doncasterbassetlawteachinghospitalsnhsft"
+},
 "nhs:C9279-26-00055": {
 "d": "2026-12-23",
 "fp": "locallyemployeddoctorinanaestheticsicuct3equivalent|universityhospitalssussexnhsfoundationtrust279"
@@ -215,6 +223,10 @@
 "nhs:C9321-26-00166": {
 "d": "2026-12-23",
 "fp": "clinicalfellowindermatology|oxforduniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9326-26-00079": {
+"d": "2026-12-23",
+"fp": "clinicalfellowinanaesthesia|surreyandsussexhealthcarenhstrust"
 },
 "nhs:C9328-26-00152": {
 "d": "2026-12-23",
@@ -320,6 +332,10 @@
 "d": "2026-12-17",
 "fp": "acutecaretrustdoctorct13intensivecaremedicine|royalunitedhospitalsbathnhsfoundationtrust"
 },
+"nhs:C9427-26-00047": {
+"d": "2026-12-23",
+"fp": "trustdoctoremergencydepartmentst12|royalunitedhospitalsbathnhsfoundationtrust"
+},
 "nhs:C9434-26-00082": {
 "d": "2026-12-16",
 "fp": "ledst12inelderlycaremedicine|buckinghamshirehealthcarenhstrust"
@@ -343,6 +359,10 @@
 "nhs:H9040-26-00108": {
 "d": "2026-12-21",
 "fp": "juniorclinicalfellowincotegeneralmedicine|aneurinbevanuniversityhealthboard"
+},
+"nhs:H9040-26-00118": {
+"d": "2026-12-23",
+"fp": "juniorclinicalfellowinobstetricsgynaecology|aneurinbevanuniversityhealthboard"
 },
 "nhs:H9050-26-00287": {
 "d": "2026-12-17",
