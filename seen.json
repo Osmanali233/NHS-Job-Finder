@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-23T12:19:53.908118+00:00",
+"last_full": "2026-12-23T13:27:20.779417+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -224,6 +224,10 @@
 "d": "2026-12-23",
 "fp": "clinicalfellowindermatology|oxforduniversityhospitalsnhsfoundationtrust"
 },
+"nhs:C9323-26-00066": {
+"d": "2026-12-23",
+"fp": "trustgradedoctorneurorehabilitation|ashfordstpetershospitalsnhsfoundationtrust"
+},
 "nhs:C9326-26-00079": {
 "d": "2026-12-23",
 "fp": "clinicalfellowinanaesthesia|surreyandsussexhealthcarenhstrust"
@@ -239,6 +243,10 @@
 "nhs:C9331-26-00053": {
 "d": "2026-12-17",
 "fp": "ledjuniorclinicalfellowmedicinefy2mt02|universityhospitalsofmorecambebaynhstrust"
+},
+"nhs:C9334-26-00142": {
+"d": "2026-12-23",
+"fp": "fourjuniorclinicalfellowfloatdoctorspsychiatry|southlondonandmaudsleynhsfoundationtrust"
 },
 "nhs:C9344-26-00087": {
 "d": "2026-12-16",
