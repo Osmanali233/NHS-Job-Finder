@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-24T10:18:30.885222+00:00",
+"last_full": "2026-12-24T11:12:24.220331+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -95,6 +95,10 @@
 "nhs:C9200-26-00126": {
 "d": "2026-12-24",
 "fp": "juniorclinicalfellowingeneralsurgery|stgeorgesuniversityhospitalsnhsfoundationtrust"
+},
+"nhs:C9201-26-00188": {
+"d": "2026-12-24",
+"fp": "clinicalacademicfellowinpsychiatry|cornwallpartnershipnhsfoundationtrust"
 },
 "nhs:C9213-26-00091": {
 "d": "2026-12-16",
@@ -340,6 +344,22 @@
 "d": "2026-12-22",
 "fp": "clinicalfellowinpaediatriccriticalcareservice|bristolnhsfoundationtrust"
 },
+"nhs:C9387-26-00430": {
+"d": "2026-12-24",
+"fp": "clinicalfellowinobsgynemedicaleducation|bristolnhsfoundationtrust"
+},
+"nhs:C9387-26-00431": {
+"d": "2026-12-24",
+"fp": "clinicalfellowinobsgynecardiacdiseaseinpregnancy|bristolnhsfoundationtrust"
+},
+"nhs:C9387-26-00433": {
+"d": "2026-12-24",
+"fp": "clinicalfellowinobsgynegynaecologicaloncology|bristolnhsfoundationtrust"
+},
+"nhs:C9387-26-00434": {
+"d": "2026-12-24",
+"fp": "clinicalfellowinobsgyneobstetricspecialinterest|bristolnhsfoundationtrust"
+},
 "nhs:C9390-26-00323": {
 "d": "2026-12-17",
 "fp": "juniorclinicalfellow|midandsouthessexnhsfoundationtrust"
@@ -359,6 +379,14 @@
 "nhs:C9391-26-00170": {
 "d": "2026-12-21",
 "fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
+},
+"nhs:C9413-26-00078": {
+"d": "2026-12-24",
+"fp": "clinicalresearchfellowecmt|thechristienhsft"
+},
+"nhs:C9413-26-00079": {
+"d": "2026-12-24",
+"fp": "clinicalresearchfellowhn|thechristienhsft"
 },
 "nhs:C9426-26-00045": {
 "d": "2026-12-24",
