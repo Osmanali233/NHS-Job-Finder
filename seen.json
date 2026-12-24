@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-24T11:54:46.911803+00:00",
+"last_full": "2026-12-24T12:41:43.404558+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -119,6 +119,10 @@
 "nhs:C9216-26-00145": {
 "d": "2026-12-24",
 "fp": "trustdoctorstrlowerinintensivecaremedicinenontraining|universityhospitalsplymouthnhstrust"
+},
+"nhs:C9223-26-00097": {
+"d": "2026-12-24",
+"fp": "locallyemployeddoctorindermatologymt04mt05equivalent|theshrewsburyandtelfordhospitalnhstrust"
 },
 "nhs:C9234-26-00078": {
 "d": "2026-12-17",
@@ -279,6 +283,10 @@
 "nhs:C9334-26-00142": {
 "d": "2026-12-23",
 "fp": "fourjuniorclinicalfellowfloatdoctorspsychiatry|southlondonandmaudsleynhsfoundationtrust"
+},
+"nhs:C9337-26-00084": {
+"d": "2026-12-24",
+"fp": "shoforgynaecologyandobstetrics|londonnorthwestuniversityhealthcarenhstrust"
 },
 "nhs:C9344-26-00087": {
 "d": "2026-12-16",
