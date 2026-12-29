@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-29T09:32:59.189417+00:00",
+"last_full": "2026-12-29T10:26:02.069503+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -143,6 +143,10 @@
 "nhs:C9253-26-00089": {
 "d": "2026-12-23",
 "fp": "trustdoctornontraininglevel1ingeneralsurgery|thedudleygroupnhsfoundationtrust"
+},
+"nhs:C9253-26-00090": {
+"d": "2026-12-29",
+"fp": "trustdoctornontraininglevel2inobstetricsgynaecology|thedudleygroupnhsfoundationtrust"
 },
 "nhs:C9259-26-00134": {
 "d": "2026-12-28",
