@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-29T11:16:33.178326+00:00",
+"last_full": "2026-12-29T11:59:35.523291+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -403,6 +403,10 @@
 "nhs:C9391-26-00170": {
 "d": "2026-12-21",
 "fp": "mt03juniorclinicalfellowobstetricsandgynaecology|royalfreelondonnhsfoundationtrust"
+},
+"nhs:C9411-26-00043": {
+"d": "2026-12-29",
+"fp": "clinicalfellow|alderheychildrensnhsfoundationtrust"
 },
 "nhs:C9413-26-00078": {
 "d": "2026-12-29",
