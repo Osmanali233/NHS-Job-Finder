@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-30T11:27:40.126738+00:00",
+"last_full": "2026-12-30T12:08:10.266181+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -275,6 +275,10 @@
 "nhs:C9309-26-00125": {
 "d": "2026-12-30",
 "fp": "trustgradedoctorstroke|universitycollegelondonhospitalsnhsfoundationtrust"
+},
+"nhs:C9309-26-00143": {
+"d": "2026-12-30",
+"fp": "juniorclinicalfellowinpaedendocrinologyadolescentmedicine|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9320-26-00154": {
 "d": "2026-12-30",
