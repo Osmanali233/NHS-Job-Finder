@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-30T08:28:20.842240+00:00",
+"last_full": "2026-12-30T09:17:20.592336+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -255,6 +255,10 @@
 "nhs:C9301-26-00167": {
 "d": "2026-12-17",
 "fp": "trustdoctorinacutepsychiatry|midlandspartnershipnhsfoundationtrust"
+},
+"nhs:C9302-26-00027": {
+"d": "2026-12-30",
+"fp": "undergraduateteachingfellowandrotationalsurgicaldoctor|wrightingtonwiganleighteachinghospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00067": {
 "d": "2026-12-22",
