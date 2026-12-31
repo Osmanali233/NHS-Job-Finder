@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-31T12:25:07.994864+00:00",
+"last_full": "2026-12-31T13:28:42.143644+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -359,6 +359,10 @@
 "nhs:C9364-26-00028": {
 "d": "2026-12-21",
 "fp": "lastrustgradestlevelpsychiatry|essexpartnershipuniversitynhsfoundationtrust"
+},
+"nhs:C9364-26-00044": {
+"d": "2026-12-31",
+"fp": "lastrustgradectlevelpsychiatry|essexpartnershipuniversitynhsfoundationtrust"
 },
 "nhs:C9369-26-00136": {
 "d": "2026-12-31",
