@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-31T10:56:47.803190+00:00",
+"last_full": "2026-12-31T11:39:35.969738+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -419,6 +419,10 @@
 "nhs:C9387-26-00434": {
 "d": "2026-12-31",
 "fp": "clinicalfellowinobsgyneobstetricspecialinterest|bristolnhsfoundationtrust"
+},
+"nhs:C9387-26-00465": {
+"d": "2026-12-31",
+"fp": "clinicalteachingfellowinobstetricsandgynaecology|bristolnhsfoundationtrust"
 },
 "nhs:C9390-26-00323": {
 "d": "2026-12-17",
