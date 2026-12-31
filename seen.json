@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-31T15:13:50.711521+00:00",
+"last_full": "2026-12-31T15:59:17.484696+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -195,6 +195,10 @@
 "nhs:C9262-26-1799": {
 "d": "2026-12-15",
 "fp": "clinicalfellowinemergencymedicine|northcumbriaintegratedcarenhsfoundationtrust"
+},
+"nhs:C9265-26-00103": {
+"d": "2026-12-31",
+"fp": "juniorclinicalfellow|northamptongeneralhospital"
 },
 "nhs:C9267-26-00181": {
 "d": "2026-12-21",
