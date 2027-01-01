@@ -5,7 +5,7 @@
 "nhs": 0,
 "scot": 0
 },
-"last_full": "2026-12-31T23:53:29.528108+00:00",
+"last_full": "2027-01-01T00:32:39.571835+00:00",
 "ready": [
 "nhs",
 "hsc",
@@ -49,7 +49,7 @@
 "fp": "trustdoctoranaestheticsnorth|royaldevonuniversityhealthcarenhsfoundationtrust"
 },
 "nhs:C0023-26-00175": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustdoctorsurgicalspecialtyct1coretraininglevel|royaldevonuniversityhealthcarenhsfoundationtrust"
 },
 "nhs:C9155-GSMD-1226-32": {
@@ -73,7 +73,7 @@
 "fp": "clinicalteachingfellowintraumaandorthopaedics|nottinghamuniversityhospitalsnhstrusts"
 },
 "nhs:C9184-26-00225": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinemergencymedicine|somersetnhsfoundationtrust"
 },
 "nhs:C9188-26-00066": {
@@ -117,7 +117,7 @@
 "fp": "juniorclinicalfellow|kingscollegehospitalnhsfoundationtrust"
 },
 "nhs:C9213-26-00108": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellowinpaediatricmedicineandneurosciences|kingscollegehospitalnhsfoundationtrust"
 },
 "nhs:C9213-26-00113": {
@@ -129,7 +129,7 @@
 "fp": "clinicalfellowfoundationyear3doctorinacutemedicine|sherwoodforesthospitalsnhsfoundationtrust"
 },
 "nhs:C9216-26-00145": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustdoctorstrlowerinintensivecaremedicinenontraining|universityhospitalsplymouthnhstrust"
 },
 "nhs:C9223-26-00097": {
@@ -165,7 +165,7 @@
 "fp": "trustdoctoreqvtost12inpalliativemedicine|bartshealthnhstrust"
 },
 "nhs:C9259-26-00136": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustdoctoreqvtost12insolidtumouroncology|bartshealthnhstrust"
 },
 "nhs:C9259-26-00142": {
@@ -189,7 +189,7 @@
 "fp": "internalclinicalfellowinqualityimprovementgeneralsurgery|northcumbriaintegratedcarenhsfoundationtrust"
 },
 "nhs:C9262-26-00189": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustdoctorearnosethroatfy2equivalent|northcumbriaintegratedcarenhsfoundationtrust"
 },
 "nhs:C9262-26-1799": {
@@ -197,7 +197,7 @@
 "fp": "clinicalfellowinemergencymedicine|northcumbriaintegratedcarenhsfoundationtrust"
 },
 "nhs:C9265-26-00103": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellow|northamptongeneralhospital"
 },
 "nhs:C9267-26-00181": {
@@ -217,7 +217,7 @@
 "fp": "locallyemployedresidentdoctorintost12level|doncasterbassetlawteachinghospitalsnhsft"
 },
 "nhs:C9279-26-00055": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "locallyemployeddoctorinanaestheticsicuct3equivalent|universityhospitalssussexnhsfoundationtrust279"
 },
 "nhs:C9287-26-00185": {
@@ -229,7 +229,7 @@
 "fp": "juniorclinicalfellowinpaediatricsandneonatology|chelseaandwestminsterhospitalnhsfoundationtrust"
 },
 "nhs:C9289-PC-346": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellowtraumaorthopaedics|chelseaandwestminsterhospitalnhsfoundationtrust"
 },
 "nhs:C9290-26-00037": {
@@ -261,7 +261,7 @@
 "fp": "trustdoctorinacutepsychiatry|midlandspartnershipnhsfoundationtrust"
 },
 "nhs:C9302-26-00027": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "undergraduateteachingfellowandrotationalsurgicaldoctor|wrightingtonwiganleighteachinghospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00067": {
@@ -273,23 +273,23 @@
 "fp": "neurologyadvancedclinicalfellowshipmovementdisorders|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00115": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellowintyahaematologyoncology|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00125": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustgradedoctorstroke|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00139": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "trustjuniorclinicalfellowemergencydepartment|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9309-26-00143": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellowinpaedendocrinologyadolescentmedicine|universitycollegelondonhospitalsnhsfoundationtrust"
 },
 "nhs:C9320-26-00154": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "juniorclinicalfellowinpaediatrics|universityhospitalsofderbyandburtonnhsfoundationtrust"
 },
 "nhs:C9320-26-00165": {
@@ -329,7 +329,7 @@
 "fp": "fourjuniorclinicalfellowfloatdoctorspsychiatry|southlondonandmaudsleynhsfoundationtrust"
 },
 "nhs:C9337-26-00084": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "shoforgynaecologyandobstetrics|londonnorthwestuniversityhealthcarenhstrust"
 },
 "nhs:C9344-26-00087": {
@@ -345,7 +345,7 @@
 "fp": "trustdoctorct12paediatricsurgerygeneral|hulluniversityteachinghospitalsnhstrust"
 },
 "nhs:C9356-26-00091": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalteachingfellow|hulluniversityteachinghospitalsnhstrust"
 },
 "nhs:C9361-26-00055": {
@@ -409,23 +409,23 @@
 "fp": "clinicalfellowinpaediatriccriticalcareservice|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00430": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobsgynemedicaleducation|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00431": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobsgynecardiacdiseaseinpregnancy|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00432": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobsgynebenignspecialinterest|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00433": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobsgynegynaecologicaloncology|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00434": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobsgyneobstetricspecialinterest|bristolnhsfoundationtrust"
 },
 "nhs:C9387-26-00465": {
@@ -465,11 +465,11 @@
 "fp": "clinicalfellow|alderheychildrensnhsfoundationtrust"
 },
 "nhs:C9413-26-00078": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalresearchfellowecmt|thechristienhsft"
 },
 "nhs:C9413-26-00079": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalresearchfellowhn|thechristienhsft"
 },
 "nhs:C9426-26-00045": {
@@ -489,7 +489,7 @@
 "fp": "trustdoctoremergencydepartmentst12|royalunitedhospitalsbathnhsfoundationtrust"
 },
 "nhs:C9432-26-00120": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinobstetricsgynaecology|eastsuffolkandnorthessexnhsfoundationtrust"
 },
 "nhs:C9434-26-00082": {
@@ -537,7 +537,7 @@
 "fp": "welshclinicalleadershipfellow|healtheducationandimprovementwales"
 },
 "nhs:M9990-26-00127": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "tpdforaccsct1amemct2anaestheticswm|nhsengland"
 },
 "scot:275631": {
@@ -581,15 +581,15 @@
 "fp": "locumappointmentoftraininglatacuteandgeneralinternalmedicinetraining|nhsayrshirearran"
 },
 "scot:277995": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicaldevelopmentfellowemergencydepartment|nhsgreaterglasgowclyde"
 },
 "scot:278055": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalresearchfellowinrenalmedicine|nhsgreaterglasgowclyde"
 },
 "scot:278115": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicalfellowinprehospitalandretrievalmedicineemrswest|nhsgreaterglasgowclyde"
 },
 "scot:278300": {
@@ -601,35 +601,35 @@
 "fp": "267929clinicalfellowingeneralsurgery|nhslothian"
 },
 "scot:278428": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "latgeneralsurgery|nhslothian"
 },
 "scot:278556": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicaldevelopmentfellow|nhshighland"
 },
 "scot:278681": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "clinicaldevelopmentfellowinrehabpsychiatry268267pm|nhslothian"
 },
 "scot:278770": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "advancedclinicalfellowcolorectal|nhslothian"
 },
 "scot:278774": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "advancedclinicalfellowgastroenterologysjm|nhslothian"
 },
 "scot:278787": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "advancedclinicalfellowgastroenterologysjm|nhslothian"
 },
 "scot:278999": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "residentdoctorclinicalfellowplasticsurgery|nhstayside"
 },
 "scot:279006": {
-"d": "2026-12-31",
+"d": "2027-01-01",
 "fp": "residentdoctorclinicalfellowctplasticsurgery|nhstayside"
 }
 }
